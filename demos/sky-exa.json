@@ -1,0 +1,1307 @@
+{
+  "timeline": [
+    {
+      "name": "June 2023 Canadian wildfire smoke over New York",
+      "place": "New York City and Syracuse, New York, United States",
+      "shortPlace": "New York City",
+      "date": "2023-06-07",
+      "dateLabel": "2023-06-07",
+      "localTime": "Morning of June 7 (satellite/photo timing; exact observation time not reported)",
+      "kind": "Canadian wildfire-smoke haze",
+      "skyColor": "Muted red morning Sun; gray/orange-tinted skies",
+      "aod": null,
+      "pm25": ">400 µg/m³ in Syracuse, New York",
+      "visibility": "Smoke haze partially obscured New York City’s skyline",
+      "quote": "On June 7, 2023, smoke swept into New York and Pennsylvania; AirNow monitors measured PM2.5 above 400 micrograms per cubic meter in Syracuse, and the photograph showed smoke reddening the morning Sun and turning skies gray.",
+      "sourceTitle": "Smoke Smothers the Northeast - NASA Science",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/smoke-smothers-the-northeast-151433/",
+      "citations": [
+        {
+          "title": "Smoke Smothers the Northeast - NASA Science",
+          "url": "https://science.nasa.gov/earth/earth-observatory/smoke-smothers-the-northeast-151433/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "tz": -4
+    },
+    {
+      "name": "Red skies from Siberian-fire smoke",
+      "place": "Pacific Northwest, United States (especially Oregon)",
+      "shortPlace": "Oregon",
+      "date": "2015-04-19",
+      "dateLabel": "2015-04-19",
+      "localTime": "14:05 PDT (satellite image time; sunset observation time not specified)",
+      "kind": "wildfire-smoke-induced reddish sunset",
+      "skyColor": "red or orange-tinted",
+      "aod": null,
+      "pm25": null,
+      "visibility": null,
+      "quote": "Smoke from fires burning in Siberia ... is causing reddish sunsets in the U.S. Pacific Northwest. The MODIS instrument ... captured an image of smoke on April 19 at 21:05 UTC (2:05 p.m. PDT)…",
+      "sourceTitle": "Red Skies in U.S. Pacific Northwest Caused by Smoke from Siberian Fires",
+      "sourceUrl": "https://www.nasa.gov/image-article/red-skies-u-s-pacific-northwest-caused-by-smoke-from-siberian-fires/",
+      "citations": [
+        {
+          "title": "Red Skies in U.S. Pacific Northwest Caused by Smoke from Siberian Fires",
+          "url": "https://www.nasa.gov/image-article/red-skies-u-s-pacific-northwest-caused-by-smoke-from-siberian-fires/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 44,
+      "lon": -120.5,
+      "tz": -7
+    },
+    {
+      "name": "Canadian wildfire smoke over the U.S. Northeast",
+      "place": "Philadelphia, New York City, Washington and Boston region, United States",
+      "shortPlace": "New York City",
+      "date": "2021-07-20",
+      "dateLabel": "2021-07-20/21",
+      "localTime": null,
+      "kind": "wildfire-smoke haze and reddened sunsets",
+      "skyColor": "hazy skies; reddened sunsets",
+      "aod": null,
+      "pm25": null,
+      "visibility": "Haze at times partially obscured New York City’s skyline",
+      "quote": "Skies turned hazy from Pittsburgh to Washington to Boston, as smoke from fires in Canada poured into the U.S. Northeast ... on July 20-21, 2021. Haze darkened skies and reddened sunsets ... In New York City, levels of fine particulate pollution rose above 170 on the air quality index ... The haze grew so thick at…",
+      "sourceTitle": "Smoke Across North America",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/smoke-across-north-america-148610/",
+      "citations": [
+        {
+          "title": "Smoke Across North America",
+          "url": "https://science.nasa.gov/earth/earth-observatory/smoke-across-north-america-148610/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "tz": -4
+    },
+    {
+      "name": "California 2020 wildfire red-haze episode",
+      "place": "Northern California, including Sacramento and Napa Valleys",
+      "shortPlace": "Sacramento",
+      "date": "2020-08-19",
+      "dateLabel": "2020-08-19/20",
+      "localTime": "12:30 a.m. (black-carbon map/model timestamp; sky observation time not specified)",
+      "kind": "wildfire-smoke red haze",
+      "skyColor": "red haze",
+      "aod": null,
+      "pm25": null,
+      "visibility": null,
+      "quote": "On August 19, air quality monitors reported unhealthy levels of pollution across California as the smoke tinged skies with red haze. In fact, atmospheric testing showed Northern California had the worst air…",
+      "sourceTitle": "Wildfire Smoke Shrouds the U.S. West",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/wildfire-smoke-shrouds-the-us-west-147151/",
+      "citations": [
+        {
+          "title": "Wildfire Smoke Shrouds the U.S. West",
+          "url": "https://science.nasa.gov/earth/earth-observatory/wildfire-smoke-shrouds-the-us-west-147151/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 38.5816,
+      "lon": -121.4944,
+      "tz": -7
+    },
+    {
+      "name": "2019–20 NSW bushfire smoke visibility event",
+      "place": "Goulburn, Southern Tablelands, New South Wales, Australia",
+      "shortPlace": "Goulburn",
+      "date": "2019-12-31",
+      "dateLabel": "2019-12-31",
+      "localTime": "19:00 local time",
+      "kind": "bushfire-smoke reduced visibility",
+      "skyColor": null,
+      "aod": null,
+      "pm25": null,
+      "visibility": "NEPH 105.1 (50 times the benchmark; nephelometer visibility-reduction index)",
+      "quote": "The highest hourly nephelometer reading since 1994 was 105.1, 50 times the benchmark, at Goulburn in the Southern Tablelands on 31 December 2019. This was due to bushfire smoke. ... Goulburn…",
+      "sourceTitle": "Air quality special statement spring–summer 2019–20: visibility",
+      "sourceUrl": "https://www.environment.nsw.gov.au/topics/air/nsw-air-quality-statements/special-statement-spring-summer-2019-20/visibility",
+      "citations": [
+        {
+          "title": "Air quality special statement spring–summer 2019–20: visibility",
+          "url": "https://www.environment.nsw.gov.au/topics/air/nsw-air-quality-statements/special-statement-spring-summer-2019-20/visibility"
+        }
+      ],
+      "confidence": "high",
+      "lat": -34.7547,
+      "lon": 149.6186,
+      "tz": 11
+    },
+    {
+      "name": "Gironde forest-fire smoke plume over Arcachon",
+      "place": "Arcachon, Gironde, France",
+      "shortPlace": "Arcachon",
+      "date": "2022-07-18",
+      "dateLabel": "2022-07-18",
+      "localTime": "12:30 UTC (AOD peak around 10:30 UTC)",
+      "kind": "wildfire-smoke haze/pollution",
+      "skyColor": null,
+      "aod": "1.87",
+      "pm25": null,
+      "visibility": null,
+      "quote": "Les observations photométriques ... enregistrent ... un pic le 18 juillet 2022 (AOD à 500 nm de 1.87) vers 10h30 UTC ... la composition colorée MSG/SEVIRI (18 Juillet 2022 12h UTC) permet de…",
+      "translation": {
+        "language": "French",
+        "text": "Photometric observations recorded a peak on July 18, 2022 (AOD of 1.87 at 500 nm) around 10:30 UTC."
+      },
+      "sourceTitle": "La pollution des feux girondins déferle sur le nord de la France",
+      "sourceUrl": "https://www.aeris-data.fr/la-pollution-des-feux-girondins-deferle-sur-le-nord-de-la-france/",
+      "citations": [
+        {
+          "title": "La pollution des feux girondins déferle sur le nord de la France",
+          "url": "https://www.aeris-data.fr/la-pollution-des-feux-girondins-deferle-sur-le-nord-de-la-france/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 44.6587,
+      "lon": -1.1683,
+      "tz": 2
+    },
+    {
+      "name": "March 2022 Saharan dust intrusion",
+      "place": "A Coruña, Spain",
+      "shortPlace": "A Coruña",
+      "date": "2022-03-15",
+      "dateLabel": "2022-03-15",
+      "localTime": "13:28–13:44 (reported instrument times; timezone not specified)",
+      "kind": "Saharan dust intrusion",
+      "skyColor": "Dust covered skies; natural-color satellite imagery showed suspended dust (color not specifically described for A Coruña)",
+      "aod": "~3.0 at 870 nm (also ~2.9–3.0 at 340/500 nm)",
+      "pm25": null,
+      "visibility": null,
+      "quote": "Los valores máximos fueron algo superiores a 3 (AOD es una magnitud adimensional)... 13:28:57 ~3.0 ... 13:43:59 ~3.0.",
+      "translation": {
+        "language": "Spanish",
+        "text": "The maximum values were slightly above 3 (AOD is a dimensionless quantity)… 13:28:57 ~3.0 … 13:43:59 ~3.0."
+      },
+      "sourceTitle": "Informe acerca de la intrusión de polvo de origen sahariano sobre el territorio peninsular español entre los días 14 y 16 de marzo de 2022",
+      "sourceUrl": "https://www.aemet.es/documentos/es/conocermas/recursos_en_linea/publicaciones_y_estudios/estudios/Polvo_Atmosferico/informe-intrusionPolvo-web-AEMET.pdf",
+      "citations": [
+        {
+          "title": "Informe acerca de la intrusión de polvo de origen sahariano sobre el territorio peninsular español entre los días 14 y 16 de marzo de 2022",
+          "url": "https://www.aemet.es/documentos/es/conocermas/recursos_en_linea/publicaciones_y_estudios/estudios/Polvo_Atmosferico/informe-intrusionPolvo-web-AEMET.pdf"
+        }
+      ],
+      "confidence": "high",
+      "lat": 43.3623,
+      "lon": -8.4115,
+      "tz": 2
+    },
+    {
+      "name": "Red Dawn dust storm",
+      "place": "Sydney, New South Wales, Australia",
+      "shortPlace": "Sydney",
+      "date": "2009-09-23",
+      "dateLabel": "2009-09-23",
+      "localTime": "morning; exact time not reported in source",
+      "kind": "Australian inland dust storm",
+      "skyColor": "eerie red / thick orange haze",
+      "aod": null,
+      "pm25": null,
+      "visibility": "400 m at Sydney Airport",
+      "quote": "The Red Dawn dust storm on 22 and 23 September 2009 ... was the largest to pass over Sydney in term of reduced visibility ... (400 m)... Red Dawn ... greeted the people of Sydney with a morning sky that glowed an eerie red.",
+      "sourceTitle": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+      "sourceUrl": "https://doi.org/10.1016/j.aeolia.2011.06.003",
+      "citations": [
+        {
+          "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+          "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+        }
+      ],
+      "confidence": "high",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "tz": 10
+    },
+    {
+      "name": "Australian dust storm",
+      "place": "Brisbane, Queensland, Australia",
+      "shortPlace": "Brisbane",
+      "date": "2009-09-23",
+      "dateLabel": "2009-09-23",
+      "localTime": "about 12:00–13:00",
+      "kind": "Australian inland dust storm",
+      "skyColor": "eerie red-orange",
+      "aod": null,
+      "pm25": "814",
+      "visibility": "dropped to a few metres around noon",
+      "quote": "By 12 noon, resulted in a drop in visibility to a few metres. Dust in the air gave the environment an eerie red-orange colour... the maximum average PM2.5 and PM10 values of 814 and 6460 µg m−3…",
+      "sourceTitle": "Characteristics of airborne ultrafine and coarse particles during the Australian dust storm of 23 September 2009",
+      "sourceUrl": "https://eprints.qut.edu.au/46099/1/46099.pdf",
+      "citations": [
+        {
+          "title": "Characteristics of airborne ultrafine and coarse particles during the Australian dust storm of 23 September 2009",
+          "url": "https://eprints.qut.edu.au/46099/1/46099.pdf"
+        }
+      ],
+      "confidence": "high",
+      "lat": -27.4698,
+      "lon": 153.0251,
+      "tz": 10
+    },
+    {
+      "name": "Extraordinary Beijing Asian dust event",
+      "place": "Xianghe/Beijing area, China",
+      "shortPlace": "Xianghe",
+      "date": "2006-04-17",
+      "dateLabel": "2006-04-17",
+      "localTime": "daytime; exact time not reported in source",
+      "kind": "Gobi Desert / Asian dust storm",
+      "skyColor": "yellow strong appearance; dust almost completely obscured the sun",
+      "aod": "greater than 4.0 (surface AOD); MODIS/site-region value about 0.76 reported in event description",
+      "pm25": null,
+      "visibility": "Bohai Sea completely obscured by dust layer (local visibility distance not quantified)",
+      "quote": "An intense Asian dust storm occurred over the Xianghe site on 17 April 2006... the TSI-440 movie ... showed no clouds over the site, indicating that the dust almost completely obscured the sun…",
+      "sourceTitle": "A study of Asian dust plumes using satellite, surface, and aircraft measurements during the INTEX-B field experiment",
+      "sourceUrl": "https://www2.atmos.umd.edu/~zli/PDF_papers/2010JD014134.pdf",
+      "citations": [
+        {
+          "title": "A study of Asian dust plumes using satellite, surface, and aircraft measurements during the INTEX-B field experiment",
+          "url": "https://www2.atmos.umd.edu/~zli/PDF_papers/2010JD014134.pdf"
+        }
+      ],
+      "confidence": "high",
+      "lat": 39.753,
+      "lon": 116.982,
+      "tz": 8
+    },
+    {
+      "name": "Taal volcanic plume air-pollution episode",
+      "place": "Hong Kong, China",
+      "shortPlace": "Hong Kong",
+      "date": "2024-04-01",
+      "dateLabel": "2024-04-01 to 2024-04-02",
+      "localTime": "2024-04-01 19:00 (Hong Kong time)",
+      "kind": "volcanic aerosol plume / reduced visibility",
+      "skyColor": null,
+      "aod": null,
+      "pm25": "38",
+      "visibility": "4.4 km minimum overnight",
+      "quote": "In south China, concentrations of fine particulate matter (PM2.5) ... peaked at 38 μg/m3 at 7 pm on April 1 ... visibility declined and reached the lowest level of 4.4 km overnight between April 1…",
+      "sourceTitle": "Mysterious air pollution in south China linked to volcanic emissions from the Philippines",
+      "sourceUrl": "https://doi.org/10.1038/s43247-025-02073-y",
+      "citations": [
+        {
+          "title": "Mysterious air pollution in south China linked to volcanic emissions from the Philippines",
+          "url": "https://doi.org/10.1038/s43247-025-02073-y"
+        }
+      ],
+      "confidence": "high",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "tz": 8
+    },
+    {
+      "name": "Nishinoshima volcanic-aerosol haze",
+      "place": "Kaohsiung, Taiwan",
+      "shortPlace": "Kaohsiung",
+      "date": "2020-08-05",
+      "dateLabel": "2020-08-05 onward (eruption July–August 2020)",
+      "localTime": null,
+      "kind": "volcanic aerosol plume / haze",
+      "skyColor": null,
+      "aod": null,
+      "pm25": null,
+      "visibility": "Hazy air conditions reported",
+      "quote": "The emitted aerosols arrived in Taiwan in early August and caused hazy air conditions in a few cities. In the city of Kaohsiung ... Increasing aerosol loadings were observed, beginning on 5 August…",
+      "sourceTitle": "Optical properties of volcanic aerosols from eruptions of Nishinoshima Island observed in Southern Taiwan",
+      "sourceUrl": "https://doi.org/10.1364/ao.416745",
+      "citations": [
+        {
+          "title": "Optical properties of volcanic aerosols from eruptions of Nishinoshima Island observed in Southern Taiwan",
+          "url": "https://doi.org/10.1364/ao.416745"
+        }
+      ],
+      "confidence": "high",
+      "lat": 22.6273,
+      "lon": 120.3014,
+      "tz": 8
+    },
+    {
+      "name": "Eyjafjallajökull ash plume over Leipzig",
+      "place": "Leipzig, Germany",
+      "shortPlace": "Leipzig",
+      "date": "2010-04-16",
+      "dateLabel": "2010-04-16",
+      "localTime": "13:00–14:00 UTC (15:00–16:00 CEST)",
+      "kind": "volcanic ash plume / strong atmospheric optical extinction",
+      "skyColor": null,
+      "aod": "1",
+      "pm25": null,
+      "visibility": null,
+      "quote": "When this ash layer, originating from the Eyjafjoll eruptions in southern Iceland, crossed Leipzig ... the total 500 nm aerosol optical depth reached 1.0, and the ash-related optical depth was about…",
+      "sourceTitle": "The 16 April 2010 major volcanic ash plume over central Europe: EARLINET lidar and AERONET photometer observations at Leipzig and Munich, Germany",
+      "sourceUrl": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2010GL043809",
+      "citations": [
+        {
+          "title": "The 16 April 2010 major volcanic ash plume over central Europe: EARLINET lidar and AERONET photometer observations at Leipzig and Munich, Germany",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2010GL043809"
+        }
+      ],
+      "confidence": "high",
+      "lat": 51.3397,
+      "lon": 12.3731,
+      "tz": 2
+    },
+    {
+      "name": "Tonga eruption ash-cloud sunrise",
+      "place": "Queensland coast, Australia (including Mooloolaba, Mackay and Townsville)",
+      "shortPlace": "Queensland coast",
+      "date": "2022-01-17",
+      "dateLabel": "2022-01-17",
+      "localTime": "Sunrise / early morning (local time)",
+      "kind": "volcanic ash cloud / light-scattering sky-color event",
+      "skyColor": "Deep reds, oranges, purple and pink; golden sun",
+      "aod": null,
+      "pm25": null,
+      "visibility": null,
+      "quote": "The volcanic ash cloud from Tonga drifted over Queensland overnight and this morning ... the plume ... painted the early morning sky a range of vivid colours. ... the skies changed from deep reds and oranges to purple and pink within…",
+      "sourceTitle": "Tongan volcano creates 'eerie' sunrise thousands of kilometres away in Queensland",
+      "sourceUrl": "https://www.abc.net.au/news/2022-01-17/volcanic-ash-creates-eerie-sunrise-in-queensland/100760792",
+      "citations": [
+        {
+          "title": "Tongan volcano creates 'eerie' sunrise thousands of kilometres away in Queensland",
+          "url": "https://www.abc.net.au/news/2022-01-17/volcanic-ash-creates-eerie-sunrise-in-queensland/100760792"
+        }
+      ],
+      "confidence": "high",
+      "lat": -26.68,
+      "lon": 153.1,
+      "tz": 10
+    },
+    {
+      "name": "Cabauw exceptionally blue-sky day",
+      "place": "Cabauw (Ruisdael Observatory), Netherlands",
+      "shortPlace": "Cabauw",
+      "date": "2025-03-18",
+      "dateLabel": "2025-03-18",
+      "localTime": null,
+      "kind": "exceptional atmospheric clarity / blue daytime sky",
+      "skyColor": "Blue; blueness index 71%",
+      "aod": null,
+      "pm25": null,
+      "visibility": null,
+      "quote": "The result was clean air with exceptionally few suspended dust particles (aerosols)... fewer aerosols means a bluer colour... This index comes out to 71%, the same as on 22 March 2020.",
+      "sourceTitle": "Blue skies 5 years after Covid lockdown – Ruisdael",
+      "sourceUrl": "https://ruisdael-observatory.nl/blue-skies-5-years-after-covid-lockdown/",
+      "citations": [
+        {
+          "title": "Blue skies 5 years after Covid lockdown – Ruisdael",
+          "url": "https://ruisdael-observatory.nl/blue-skies-5-years-after-covid-lockdown/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 51.971,
+      "lon": 4.927,
+      "tz": 1
+    },
+    {
+      "name": "Cabauw bluest spring day in measurement series",
+      "place": "Cabauw (Ruisdael Observatory), Netherlands",
+      "shortPlace": "Cabauw",
+      "date": "2020-03-22",
+      "dateLabel": "2020-03-22",
+      "localTime": null,
+      "kind": "exceptional atmospheric clarity / blue daytime sky during COVID lockdown",
+      "skyColor": "Blue; blueness index 71%",
+      "aod": null,
+      "pm25": null,
+      "visibility": null,
+      "quote": "This index comes out to 71%, the same as on 22 March 2020, which was the bluest spring day in the measurement series so far.",
+      "sourceTitle": "Blue skies 5 years after Covid lockdown – Ruisdael",
+      "sourceUrl": "https://ruisdael-observatory.nl/blue-skies-5-years-after-covid-lockdown/",
+      "citations": [
+        {
+          "title": "Blue skies 5 years after Covid lockdown – Ruisdael",
+          "url": "https://ruisdael-observatory.nl/blue-skies-5-years-after-covid-lockdown/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 51.971,
+      "lon": 4.927,
+      "tz": 1
+    },
+    {
+      "name": "Delhi lockdown blue-sky emergence",
+      "place": "Delhi, India",
+      "shortPlace": "Delhi",
+      "date": "2020-03-30",
+      "dateLabel": "2020-03-30",
+      "localTime": null,
+      "kind": "pollution reduction / clearer blue sky during COVID-19 lockdown",
+      "skyColor": "Blue (event title and study description)",
+      "aod": null,
+      "pm25": "20",
+      "visibility": null,
+      "quote": "A substantial decrease in PM 2.5 concentration is explicit... [North Campus] ... lowest 20 µg/m3 on 30 March 2020... The title identifies the phenomenon as 'Emergence of Blue Sky Over Delhi'.",
+      "sourceTitle": "Emergence of Blue Sky Over Delhi Due to Coronavirus Disease (COVID-19) Lockdown Implications",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7246289/",
+      "citations": [
+        {
+          "title": "Emergence of Blue Sky Over Delhi Due to Coronavirus Disease (COVID-19) Lockdown Implications",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7246289/"
+        }
+      ],
+      "confidence": "high",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "tz": 5.5
+    },
+    {
+      "name": "Europe’s post-eruption flight-grounding blue skies",
+      "place": "London and other European cities",
+      "shortPlace": "London",
+      "date": "2010-04-21",
+      "dateLabel": "2010-04-21",
+      "localTime": null,
+      "kind": "exceptional atmospheric clarity / reduced aviation contrail haze",
+      "skyColor": "Pristine, unusually deep blue",
+      "aod": null,
+      "pm25": null,
+      "visibility": null,
+      "quote": "Londoners and other city dwellers across Europe were treated to a rare spectacle of nature: Pristine, blue skies brighter than any in recent memory... Without aircraft contrails, 'the skies have…",
+      "sourceTitle": "Ash cloud's silver lining: bluer skies",
+      "sourceUrl": "https://www.nbcnews.com/id/wbna36695606",
+      "citations": [
+        {
+          "title": "Ash cloud's silver lining: bluer skies",
+          "url": "https://www.nbcnews.com/id/wbna36695606"
+        }
+      ],
+      "confidence": "high",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "tz": 1
+    }
+  ],
+  "examples": [
+    {
+      "query": "New York City, June 7, 2023",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "tz": -4,
+      "hour": 15,
+      "content": {
+        "place": "New York City",
+        "date": "June 7, 2023",
+        "local_time": "Afternoon (worst conditions mid-afternoon through evening; e.g., photo taken at 14:02 EDT, AQI peaked at 5 p.m.)",
+        "sky_color": "Deep hazy orange / orange-gray (rust, yellowish, sepia-tinted) sky with a reddened, bronze-like sun; streetlights turned on at 2 p.m.",
+        "cause": "Smoke from Canadian wildfires (mainly Quebec, with Nova Scotia fires) funneled south by a coastal low-pressure system / omega-block pattern",
+        "aerosol_optical_depth": "Smoke AOD ~1.48 (CAMS daily mean for June 7); GOES-16 satellite AOD showed a pulse of very thick smoke with AOD > 1",
+        "pm25_ug_m3": "Daily average ~100-117 µg/m³ (NYC record daily average; Queens daily avg 200.4 µg/m³ per one study; hourly peaks above 400 µg/m³ in Queens; ~315 µg/m³ measured in NJ/NYC area at peak 15:30-17:00 EST)",
+        "visibility": "Down to ~1 km (visibility dropped below 1 mile in Central Park; flights delayed at LaGuardia and Newark due to low visibility)",
+        "summary": "On June 7, 2023, New York City's sky turned a deep hazy orange to orange-gray as a thick plume of smoke from Canadian wildfires in Quebec (and Nova Scotia) was funneled south by a coastal low-pressure system. The haze peaked in the afternoon and evening: the sun looked red/bronze, streetlights switched on at 2 p.m., and visibility fell to about 1 km, delaying flights at LaGuardia and Newark. Air quality hit a record AQI of 484 (hazardous), with daily-average PM2.5 around 100-117 µg/m³ citywide (hourly peaks above 400 µg/m³ in Queens) and satellite-measured aerosol optical depth exceeding 1 (CAMS daily smoke AOD ~1.48)."
+      },
+      "grounding": [
+        {
+          "field": "place",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+              "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+            },
+            {
+              "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+              "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc"
+            },
+            {
+              "title": "New York under Canada's smoke | Climaturk",
+              "url": "https://climaturk.com/en/events/nyc-smoke-2023"
+            }
+          ]
+        },
+        {
+          "field": "date",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+              "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+            },
+            {
+              "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+              "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc"
+            },
+            {
+              "title": "New York under Canada's smoke | Climaturk",
+              "url": "https://climaturk.com/en/events/nyc-smoke-2023"
+            }
+          ]
+        },
+        {
+          "field": "local_time",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Untitled Publication",
+              "url": "https://doi.org/10.1002/wea.v78.8"
+            },
+            {
+              "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+              "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+            },
+            {
+              "title": "Smoke from Canada wildfires blankets New York, East Coast - Los Angeles Times",
+              "url": "https://www.latimes.com/world-nation/story/2023-06-07/wildfire-smoke-canada-wildfires-east-coast-new-york-air-quality"
+            }
+          ]
+        },
+        {
+          "field": "sky_color",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+              "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+            },
+            {
+              "title": "Orange Skies and Burning Eyes as Smoke Shrouds New York City",
+              "url": "https://www.nytimes.com/2023/06/07/nyregion/nyc-wildfire-smoke-scenes.html"
+            },
+            {
+              "title": "See eerie orange skies over New York City as Canadian wildfire smoke blankets Northeast | Fox Weather",
+              "url": "https://www.foxweather.com/weather-news/photos-wildfire-smoke-new-york-city-northeast"
+            }
+          ]
+        },
+        {
+          "field": "cause",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+              "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+            },
+            {
+              "title": "Smoke Smothers the Northeast - NASA Science",
+              "url": "https://science.nasa.gov/earth/earth-observatory/smoke-smothers-the-northeast-151433/"
+            },
+            {
+              "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+              "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc"
+            }
+          ]
+        },
+        {
+          "field": "aerosol_optical_depth",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "New York under Canada's smoke | Climaturk",
+              "url": "https://climaturk.com/en/events/nyc-smoke-2023"
+            },
+            {
+              "title": "NOAA Satellite Data for Wildfire Smoke: A Case Study of the Historic Early June 2023 Canadian Wildfire Smoke Intrusion",
+              "url": "https://www.weather.gov/media/climateservices/CPASW/2024/Tuesday/3-Tues-Session4-Huff.pdf"
+            }
+          ]
+        },
+        {
+          "field": "pm25_ug_m3",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+              "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc"
+            },
+            {
+              "title": "A Wall of Smoke: Understanding the Drivers of the June 2023 Canadian Wildfire Smoke Event for New York City",
+              "url": "https://spencerahill.github.io/papers/randazzo-etal-jgr-2026-wall-of-smoke.pdf"
+            },
+            {
+              "title": "Radiative cooling in New York/New Jersey metropolitan areas by wildfire particulate matter emitted from the Canadian wildfires of 2023 | Communications Earth & Environment",
+              "url": "https://www.nature.com/articles/s43247-025-02214-3"
+            }
+          ]
+        },
+        {
+          "field": "visibility",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Untitled Publication",
+              "url": "https://doi.org/10.1002/wea.v78.8"
+            },
+            {
+              "title": "Worst air quality in the world: wildfire smog smothers New York | Royal Meteorological Society",
+              "url": "https://www.rmets.org/metmatters/worst-air-quality-world-wildfire-smog-smothers-new-york"
+            },
+            {
+              "title": "New York’s air quality reaches “hazardous” level, by far the worst in the world - Ars Technica",
+              "url": "https://arstechnica.com/science/2023/06/wildfire-smoke-and-haze-in-the-eastern-united-states-should-peak-this-week/"
+            }
+          ]
+        },
+        {
+          "field": "summary",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+              "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+            },
+            {
+              "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+              "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc"
+            },
+            {
+              "title": "New York under Canada's smoke | Climaturk",
+              "url": "https://climaturk.com/en/events/nyc-smoke-2023"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+          "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke"
+        },
+        {
+          "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+          "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc"
+        },
+        {
+          "title": "New York under Canada's smoke | Climaturk",
+          "url": "https://climaturk.com/en/events/nyc-smoke-2023"
+        },
+        {
+          "title": "Untitled Publication",
+          "url": "https://doi.org/10.1002/wea.v78.8"
+        }
+      ]
+    },
+    {
+      "query": "Madrid, March 15, 2022",
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "tz": 1,
+      "hour": 13,
+      "content": {
+        "place": "Madrid and western/central Spain (Iberian Peninsula)",
+        "date": "2022-03-15",
+        "local_time": "Effects reported from early morning (dust visible from first hours, PM10 near 400 µg/m³ around 6:00 a.m.) through the whole day, with peak intensity from midday onward; no single specific time of day is stated for the sky color",
+        "sky_color": "Orange / red-orange (described as orange, reddish, rusty orange, brown/murky; gritty tinge over Madrid)",
+        "cause": "Saharan dust (calima) transported north by strong southerly winds driven by cut-off low 'Storm Celia' stalled west of Portugal, lifting dust over Morocco/Algeria and across the Mediterranean into Spain",
+        "aerosol_optical_depth": "AOD maxima slightly above 3 measured by the A Coruña CIMEL (AERONET) during the episode; CAMS dust optical depth near Madrid peaked at ~1.0 on 16 March (March mean ~0.028)",
+        "pm25_ug_m3": "~65 µg/m³ surface PM2.5 daily mean near Madrid on 15 March (CAMS reanalysis; March normal ~14); central Spain 24-h PM2.5 in the 100–260 µg/m³ range per station data",
+        "visibility": "Reduced to about 4 km (2.5 miles) in Madrid, Granada and León per AEMET",
+        "summary": "On 15 March 2022, Madrid and western/central Spain were under an extraordinary Saharan dust (calima) episode driven by cut-off low Storm Celia, which funneled dust from the Sahara across the Mediterranean. The sky turned orange/red-orange (rusty, brown, murky) from early morning, with dust coating streets, cars and terraces and 'mud rain' in places. AEMET reported visibility reduced to ~4 km in Madrid, Granada and León. Aerosol optical depth measured at A Coruña exceeded 3 (extremely high), and CAMS dust optical depth near Madrid peaked around 1.0 (on 16 March). PM2.5 near Madrid was about 65 µg/m³ (CAMS daily mean, vs. a March normal of ~14), while central Spain stations recorded 24-h PM2.5 of roughly 100–260 µg/m³; PM10 in Madrid exceeded 300–400 µg/m³ and record PM10 values (up to ~3,100–3,782 µg/m³) were measured in southeastern Spain. Air quality was rated 'extremely unfavorable' in Madrid and much of the country."
+      },
+      "grounding": [
+        {
+          "field": "place",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Red-orange Sahara dust coats Spain, makes it hard to breathe | AP News",
+              "url": "https://apnews.com/article/madrid-spain-europe-air-quality-4e27d237a68c32a7b2b6a3f6195b82eb"
+            },
+            {
+              "title": "La borrasca 'Celia' tiñe el cielo de naranja y cubre el suelo de polvo en Madrid",
+              "url": "https://www.lavanguardia.com/local/madrid/20220315/8125157/polvo-sahariano-madrid-calima-cielo-naranja.html"
+            },
+            {
+              "title": "The day Spain's sky turned brown | Climaturk",
+              "url": "https://climaturk.com/en/events/spain-dust-2022"
+            }
+          ]
+        },
+        {
+          "field": "date",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Red-orange Sahara dust coats Spain, makes it hard to breathe | AP News",
+              "url": "https://apnews.com/article/madrid-spain-europe-air-quality-4e27d237a68c32a7b2b6a3f6195b82eb"
+            },
+            {
+              "title": "The day Spain's sky turned brown | Climaturk",
+              "url": "https://climaturk.com/en/events/spain-dust-2022"
+            },
+            {
+              "title": "“Historic” Saharan dust episode in western Europe – CAMS predictions accurate | Copernicus",
+              "url": "https://atmosphere.copernicus.eu/historical-saharan-dust-episode-western-europe-cams-predictions-accurate"
+            }
+          ]
+        },
+        {
+          "field": "local_time",
+          "confidence": "medium",
+          "citations": [
+            {
+              "title": "El polvo del Sáhara golpea este martes Madrid | Somos Madrid",
+              "url": "https://www.eldiario.es/madrid/somos/polvo-sahara-golpea-martes-madrid_1_8830849.html"
+            },
+            {
+              "title": "La borrasca 'Celia' tiñe el cielo de naranja y cubre el suelo de polvo en Madrid",
+              "url": "https://www.lavanguardia.com/local/madrid/20220315/8125157/polvo-sahariano-madrid-calima-cielo-naranja.html"
+            },
+            {
+              "title": "La calima naranja de polvo del Sahara cubre el mapa de España",
+              "url": "https://www.rtve.es/noticias/20220315/polvo-sahara-calima-espana-calidad-aire/2311500.shtml"
+            }
+          ]
+        },
+        {
+          "field": "sky_color",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Red-orange Sahara dust coats Spain, makes it hard to breathe | AP News",
+              "url": "https://apnews.com/article/madrid-spain-europe-air-quality-4e27d237a68c32a7b2b6a3f6195b82eb"
+            },
+            {
+              "title": "La borrasca 'Celia' tiñe el cielo de naranja y cubre el suelo de polvo en Madrid",
+              "url": "https://www.lavanguardia.com/local/madrid/20220315/8125157/polvo-sahariano-madrid-calima-cielo-naranja.html"
+            },
+            {
+              "title": "Sahara desert dust coats swathes of Spain",
+              "url": "https://www.france24.com/en/live-news/20220315-sahara-desert-dust-coats-swathes-of-spain"
+            }
+          ]
+        },
+        {
+          "field": "cause",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "The day Spain's sky turned brown | Climaturk",
+              "url": "https://climaturk.com/en/events/spain-dust-2022"
+            },
+            {
+              "title": "Informe acerca de la intrusión de polvo de origen sahariano sobre el territorio peninsular español entre los días 14 y 16 de marzo de 2022 | Aemetblog",
+              "url": "https://aemetblog.es/2022/04/16/informe-acerca-de-la-intrusion-de-polvo-de-origen-sahariano-sobre-el-territorio-peninsular-espanol-entre-los-dias-14-y-16-de-marzo-de-2022/"
+            },
+            {
+              "title": "ACP - Extreme Saharan dust events expand northward over the Atlantic and Europe, prompting record-breaking PM10 and PM2.5 episodes",
+              "url": "https://acp.copernicus.org/articles/24/12031/2024/"
+            }
+          ]
+        },
+        {
+          "field": "aerosol_optical_depth",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Informe acerca de la intrusión de polvo de origen sahariano sobre el territorio peninsular español entre los días 14 y 16 de marzo de 2022 | Aemetblog",
+              "url": "https://aemetblog.es/2022/04/16/informe-acerca-de-la-intrusion-de-polvo-de-origen-sahariano-sobre-el-territorio-peninsular-espanol-entre-los-dias-14-y-16-de-marzo-de-2022/"
+            },
+            {
+              "title": "The day Spain's sky turned brown | Climaturk",
+              "url": "https://climaturk.com/en/events/spain-dust-2022"
+            }
+          ]
+        },
+        {
+          "field": "pm25_ug_m3",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "The day Spain's sky turned brown | Climaturk",
+              "url": "https://climaturk.com/en/events/spain-dust-2022"
+            },
+            {
+              "title": "ACP - Extreme Saharan dust events expand northward over the Atlantic and Europe, prompting record-breaking PM10 and PM2.5 episodes",
+              "url": "https://acp.copernicus.org/articles/24/12031/2024/"
+            }
+          ]
+        },
+        {
+          "field": "visibility",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Red-orange Sahara dust coats Spain, makes it hard to breathe | AP News",
+              "url": "https://apnews.com/article/madrid-spain-europe-air-quality-4e27d237a68c32a7b2b6a3f6195b82eb"
+            }
+          ]
+        },
+        {
+          "field": "summary",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Red-orange Sahara dust coats Spain, makes it hard to breathe | AP News",
+              "url": "https://apnews.com/article/madrid-spain-europe-air-quality-4e27d237a68c32a7b2b6a3f6195b82eb"
+            },
+            {
+              "title": "La borrasca 'Celia' tiñe el cielo de naranja y cubre el suelo de polvo en Madrid",
+              "url": "https://www.lavanguardia.com/local/madrid/20220315/8125157/polvo-sahariano-madrid-calima-cielo-naranja.html"
+            },
+            {
+              "title": "The day Spain's sky turned brown | Climaturk",
+              "url": "https://climaturk.com/en/events/spain-dust-2022"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "title": "Red-orange Sahara dust coats Spain, makes it hard to breathe | AP News",
+          "url": "https://apnews.com/article/madrid-spain-europe-air-quality-4e27d237a68c32a7b2b6a3f6195b82eb"
+        },
+        {
+          "title": "La borrasca 'Celia' tiñe el cielo de naranja y cubre el suelo de polvo en Madrid",
+          "url": "https://www.lavanguardia.com/local/madrid/20220315/8125157/polvo-sahariano-madrid-calima-cielo-naranja.html"
+        },
+        {
+          "title": "The day Spain's sky turned brown | Climaturk",
+          "url": "https://climaturk.com/en/events/spain-dust-2022"
+        },
+        {
+          "title": "La calima naranja de polvo del Sahara cubre el mapa de España",
+          "url": "https://www.rtve.es/noticias/20220315/polvo-sahara-calima-espana-calidad-aire/2311500.shtml"
+        }
+      ]
+    },
+    {
+      "query": "Sydney, September 23, 2009",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "tz": 10,
+      "hour": 7,
+      "content": {
+        "place": "Sydney, Australia",
+        "date": "23 September 2009",
+        "local_time": "Morning (dust arrived overnight; red dawn at sunrise ~5:43 am, haze persisted through the day until late afternoon/evening; MODIS image ~10 am local time)",
+        "sky_color": "Blood-red/crimson at dawn, fading to orange and yellow by ~7:30 am, then a grey pall by midday, returning to blue by late afternoon",
+        "cause": "Drought-dried dust from the Lake Eyre Basin/lower Channel Country and western NSW sandplains, lifted by gale-force winds from a deep cut-off low pressure system and cold front, carried ~1,500 km east to Sydney",
+        "aerosol_optical_depth": "MODIS-retrieved AOD (0.55 µm) for the plume was mostly in the range 0–2.5 (high AOD over the Tasman Sea off Sydney); no single Sydney-specific AOD value stated",
+        "pm25_ug_m3": "Daily average PM2.5 in Sydney peaked at ~1,638 µg/m³ (over 1,600 µg/m³) on 23 September 2009; highest daily PM2.5 recorded in NSW was 416 µg/m³ at Wallsend",
+        "visibility": "Reduced to ~400 m at Sydney Airport (300–500 m over the city); worst dust storm for Sydney since 1942",
+        "summary": "On 23 September 2009, Sydney was engulfed by the 'Red Dawn' dust storm — its worst since 1942. Drought-dried red dust from the Lake Eyre Basin and western NSW, driven by gale-force winds from a deep cut-off low and cold front, arrived overnight and greeted the city with a blood-red dawn (sunrise ~5:43 am). The sky shifted from crimson red to orange/yellow by ~7:30 am and to a grey pall by midday, clearing to blue by late afternoon. Visibility at Sydney Airport fell to ~400 m (300–500 m over the city), flights and ferries were disrupted, and PM10 hit a record ~15,366 µg/m³ hourly near Sydney (daily average ~11,705 µg/m³), while daily average PM2.5 peaked at ~1,638 µg/m³. MODIS satellite retrievals showed aerosol optical depth in the plume mostly between 0 and 2.5."
+      },
+      "grounding": [
+        {
+          "field": "place",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+              "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+            },
+            {
+              "title": "MWR - New South Wales - September 2009",
+              "url": "https://www.bom.gov.au/climate/mwr/nsw/mwr-nsw-200909.pdf"
+            },
+            {
+              "title": "BBC NEWS | Asia-Pacific | Desert dust storm chokes Sydney",
+              "url": "http://news.bbc.co.uk/2/hi/8270104.stm"
+            }
+          ]
+        },
+        {
+          "field": "date",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+              "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+            },
+            {
+              "title": "MWR - New South Wales - September 2009",
+              "url": "https://www.bom.gov.au/climate/mwr/nsw/mwr-nsw-200909.pdf"
+            },
+            {
+              "title": "BBC NEWS | Asia-Pacific | Desert dust storm chokes Sydney",
+              "url": "http://news.bbc.co.uk/2/hi/8270104.stm"
+            }
+          ]
+        },
+        {
+          "field": "local_time",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Sydney turns red: dust storm blankets city",
+              "url": "https://www.smh.com.au/environment/weather/sydney-turns-red-dust-storm-blankets-city-20090923-g0so.html"
+            },
+            {
+              "title": "Sydney dust blanket causes highest air pollution on record",
+              "url": "https://www.smh.com.au/environment/sydney-dust-blanket-causes-highest-air-pollution-on-record-20090923-g2eu.html"
+            },
+            {
+              "title": "The dust storm occurred on 22-23 September 2009 originated from... | Download Scientific Diagram",
+              "url": "https://www.researchgate.net/figure/The-dust-storm-occurred-on-22-23-September-2009-originated-from-southern-Lake-Eyre-Basin_fig1_220819427"
+            }
+          ]
+        },
+        {
+          "field": "sky_color",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Sydney turns red: dust storm blankets city",
+              "url": "https://www.smh.com.au/environment/weather/sydney-turns-red-dust-storm-blankets-city-20090923-g0so.html"
+            },
+            {
+              "title": "Sydney dust blanket causes highest air pollution on record",
+              "url": "https://www.smh.com.au/environment/sydney-dust-blanket-causes-highest-air-pollution-on-record-20090923-g2eu.html"
+            },
+            {
+              "title": "Sydney sees red as dust storm hits NSW",
+              "url": "https://www.smh.com.au/national/sydney-sees-red-as-dust-storm-hits-nsw-20090923-g0te.html"
+            }
+          ]
+        },
+        {
+          "field": "cause",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+              "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+            },
+            {
+              "title": "MWR - New South Wales - September 2009",
+              "url": "https://www.bom.gov.au/climate/mwr/nsw/mwr-nsw-200909.pdf"
+            },
+            {
+              "title": "Sydney's red storm: where it came from",
+              "url": "https://www.smh.com.au/environment/sydneys-red-storm-where-it-came-from-20090923-g2e0.html"
+            }
+          ]
+        },
+        {
+          "field": "aerosol_optical_depth",
+          "confidence": "medium",
+          "citations": [
+            {
+              "title": "The dust storm occurred on 22-23 September 2009 originated from... | Download Scientific Diagram",
+              "url": "https://www.researchgate.net/figure/The-dust-storm-occurred-on-22-23-September-2009-originated-from-southern-Lake-Eyre-Basin_fig1_220819427"
+            },
+            {
+              "title": "Atmospheric forcing of the three‐dimensional distribution of dust particles over Australia: A case study",
+              "url": "https://doi.org/10.1029/2012jd017748"
+            }
+          ]
+        },
+        {
+          "field": "pm25_ug_m3",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "Health effects of the September 2009 dust storm in Sydney, Australia: did emergency department visits and hospital admissions increase?",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3639126/"
+            },
+            {
+              "title": "Air quality special statement spring–summer 2019–20: PM2.5 particles | Air | Environment and Heritage",
+              "url": "https://www.environment.nsw.gov.au/topics/air/nsw-air-quality-statements/special-statement-spring-summer-2019-20/pm25"
+            }
+          ]
+        },
+        {
+          "field": "visibility",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+              "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+            },
+            {
+              "title": "MWR - New South Wales - September 2009",
+              "url": "https://www.bom.gov.au/climate/mwr/nsw/mwr-nsw-200909.pdf"
+            }
+          ]
+        },
+        {
+          "field": "summary",
+          "confidence": "high",
+          "citations": [
+            {
+              "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+              "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+            },
+            {
+              "title": "MWR - New South Wales - September 2009",
+              "url": "https://www.bom.gov.au/climate/mwr/nsw/mwr-nsw-200909.pdf"
+            },
+            {
+              "title": "Sydney turns red: dust storm blankets city",
+              "url": "https://www.smh.com.au/environment/weather/sydney-turns-red-dust-storm-blankets-city-20090923-g0so.html"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "title": "PM10 concentrations and mass transport during “Red Dawn” – Sydney 23 September 2009",
+          "url": "https://doi.org/10.1016/j.aeolia.2011.06.003"
+        },
+        {
+          "title": "MWR - New South Wales - September 2009",
+          "url": "https://www.bom.gov.au/climate/mwr/nsw/mwr-nsw-200909.pdf"
+        },
+        {
+          "title": "BBC NEWS | Asia-Pacific | Desert dust storm chokes Sydney",
+          "url": "http://news.bbc.co.uk/2/hi/8270104.stm"
+        },
+        {
+          "title": "Sydney turns red: dust storm blankets city",
+          "url": "https://www.smh.com.au/environment/weather/sydney-turns-red-dust-storm-blankets-city-20090923-g0so.html"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim": "On June 7, 2023, wildfire smoke turned the daytime sky over New York City orange.",
+      "verdict": "supported",
+      "confidence": 0.97,
+      "probabilities": {
+        "supported": 0.97,
+        "mixed": 0.03,
+        "not_supported": 0
+      },
+      "sources": [
+        {
+          "title": "Wildfire Smoke: Smoky Air Disrupts Life in the Northeast - The New York Times",
+          "url": "https://www.nytimes.com/live/2023/06/07/us/canada-wildfires-air-quality-smoke",
+          "date": "2023-06-07",
+          "quote": "# Wildfire Smoke Smoky Air Disrupts Life in the Northeast ... Published June 7, 2023 Updated May 24, 2025 Liam Stack Luis Ferré-Sadurní Michael Paulson Ed Shanahan and Emma G…"
+        },
+        {
+          "title": "See it in photos: Smoke from 2023 Canadian wildfires engulfs NYC in hazy blanket - CBS News",
+          "url": "https://www.cbsnews.com/news/pictures-new-york-city-nyc-smoke-canada-wildfire-haze/",
+          "date": "2023-06-07",
+          "quote": "Updated on: June 7, 2023 / 7:35 PM EDT / CBS News Air quality in New York City plummeted so much in early June that the city had some of the worst air pollution on the planet —…"
+        },
+        {
+          "title": "US East Coast blanketed in veil of smoke from Canadian fires | Reuters",
+          "url": "https://www.reuters.com/business/environment/us-states-under-air-quality-alerts-canadian-smoke-drifts-south-2023-06-07/",
+          "date": "2023-06-07",
+          "quote": "# US East Coast blanketed in veil of smoke from Canadian fires By Tyler Clifford June 7, 2023 3:40 PM UTC Updated June 7, 2023 Save article US East Coast blanketed in veil of…"
+        },
+        {
+          "title": "Smoke from Canada wildfires blankets New York, East Coast - Los Angeles Times",
+          "url": "https://www.latimes.com/world-nation/story/2023-06-07/wildfire-smoke-canada-wildfires-east-coast-new-york-air-quality",
+          "date": "2023-06-07",
+          "quote": "By Alexandra E. Petri Staff Writer June 7, 2023 7:14 PM PT ... West Coasters who have long lived with the danger of wildfires offered some words of wisdom to their East Coast…"
+        },
+        {
+          "title": "Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC",
+          "url": "https://advocate.nyc.gov/reports/orange-sky-red-alert-review-air-quality-emergencies-nyc",
+          "date": "2023-07-11",
+          "quote": "## Orange Sky, Red Alert: A Review of Air Quality Emergencies in NYC July 11th, 2023 ... This June, storms from Nova Scotia pushed smoke from the raging wildfires in Canada south…"
+        }
+      ]
+    },
+    {
+      "claim": "Dust and pollution are the main cause of colorful sunsets, rather than the longer path of sunlight through the atmosphere.",
+      "verdict": "not_supported",
+      "confidence": 0.9,
+      "probabilities": {
+        "supported": 0,
+        "mixed": 0.1,
+        "not_supported": 0.9
+      },
+      "sources": [
+        {
+          "title": "Colors in the Sky - Rocky Mountain National Park (U.S. National Park Service)",
+          "url": "https://home.nps.gov/romo/colors_in_the_sky.htm",
+          "date": "2012-03-31",
+          "quote": "In general, air pollution mutes sunset hues just as it degrades daytime views. But sometimes dust particles in the atmosphere contribute to colorful sunrises and sunsets…"
+        },
+        {
+          "title": "Why the Sky Changes Colors at Sunset | NOVA | PBS",
+          "url": "https://www.pbs.org/wgbh/nova/article/why-the-sky-changes-colors-at-sunset",
+          "date": "2024-10-11",
+          "quote": "Different colors have different wavelengths of light. Violet and blue have the shortest wavelengths, whereas red and orange have the longest. Gas molecules in the atmosphere are…"
+        },
+        {
+          "title": "Fact or Fiction?: Smog Creates Beautiful Sunsets | Scientific American",
+          "url": "https://www.scientificamerican.com/article/fact-or-fiction-smog-creates-beautiful-sunsets/",
+          "date": "2007-07-12",
+          "quote": "July 12, 2007 ... According to urban legend, air pollution enhances the beauty of a sunset. And pollution does indeed change the appearance of sundown, but whether it tips it in…"
+        },
+        {
+          "title": "",
+          "url": "https://www.spc.noaa.gov/publications/corfidi/sunset.html",
+          "date": "",
+          "quote": "Stephen F. Corfidi October 2024 ... What dust and pollution don't do It is often stated that natural and anthropogenic dust and pollution cause…"
+        },
+        {
+          "title": "Red Sky at Night: The Science of Sunsets | National Geographic",
+          "url": "https://www.nationalgeographic.com/science/article/131027-sunset-sky-change-color-red-clouds-science",
+          "date": "2013-10-29",
+          "quote": "But at sunset, the light takes a much longer path through the atmosphere to your eye than it did at noon, when the sun was right overhead. ... Do dust and air pollution make…"
+        }
+      ]
+    }
+  ],
+  "week": [
+    {
+      "kind": "smoke",
+      "title": "PM2.5 Costs Thailand an Estimated 1.54 Trillion Baht",
+      "url": "https://thailandnews.org/thailand/pm2-5-costs-thailand-an-estimated-1-54-trillion-baht",
+      "date": "2026-12-20",
+      "quote": "A Commerce Ministry official cited the annual economic estimate as Chai Nat entered a second week of orange-level fine-particle pollution. By George Anderssen· 20 December 2026, 07:21 (Bangkok time)…"
+    },
+    {
+      "kind": "smoke",
+      "title": "Wildfire Smoke From North America and Siberia Triggers Health Advisories in Western Europe - Brussels Post",
+      "url": "https://brusselspost.com/wildfire-smoke-from-north-america-and-siberia-triggers-health-advisories-in-western-europe",
+      "date": "2026-12-29",
+      "quote": "Tuesday, Dec 29, 2026 Brussels Post # Wildfire Smoke From North America and Siberia Triggers Health Advisories in Western Europe Public-health agencies in several Western European countries issued…"
+    },
+    {
+      "kind": "smoke",
+      "title": "Historic Wildfires in Canada Blanket Eastern US in Smoke, Reaching Florida - Новости со всего мира",
+      "url": "https://tamtamnews.ru/historic-wildfires-in-canada-blanket-eastern-us-in-smoke-reaching-florida/",
+      "date": "2026-12-21",
+      "quote": "# Historic Wildfires in Canada Blanket Eastern US in Smoke, Reaching Florida 21.12.2026 Здания в Джерси-Сити частично скрытые дымом от лесных пожаров в Канаде The relentless and unusually…"
+    },
+    {
+      "kind": "smoke",
+      "title": "Air quality advisory issued as wildfire smoke blankets Southwest Colorado - The States | EUROPESAYS.COM",
+      "url": "https://www.europesays.com/thestates/251973/",
+      "date": "2026-12-27",
+      "quote": "# Air quality advisory issued as wildfire smoke blankets Southwest Colorado * December 27, 2026 Air quality declines in La Plata County and San Juan County as smoke from wildfires blankets Southwest…"
+    },
+    {
+      "kind": "smoke",
+      "title": "Brazil sends wildfire smoke alerts to residents in 22 Pará municipalities",
+      "url": "https://www.dailuno.com/article/br-para-smoke-whatsapp-alert-2026-12-23",
+      "date": "2026-12-24",
+      "quote": "World · December 24, 2026 # Brazil sends wildfire smoke alerts to residents in 22 Pará municipalities The Health Ministry says the WhatsApp campaign is intended to reach about 500,000 people…"
+    },
+    {
+      "kind": "smoke",
+      "title": "BERNAMA - Kota Kinabalu Air Quality Very Unhealthy, API At 235",
+      "url": "https://www.bernama.com/en/region/news.php?id=2652142",
+      "date": "2026-12-26",
+      "quote": "# Kota Kinabalu Air Quality Very Unhealthy, API At 235 Published : 26/12/2026 05:16 PM KOTA KINABALU, Dec 26 (Bernama) -- Air quality in Kota Kinabalu district reached a very unhealthy level, with…"
+    },
+    {
+      "kind": "smoke",
+      "title": "Bangkok PM2.5 orange alert widens to 26 areas | THAI.NEWS",
+      "url": "https://thai.news/news/bangkok/bangkok-pm25-orange-alert-26-areas-dec-20",
+      "date": "2026-12-20",
+      "quote": "# Bangkok PM2.5 orange alert widens to 26 areas PM2.5 levels breached Thailand's 37.5 micrograms per cubic metre safety threshold across 26 Bangkok areas on December 20, peaking at 53.6 in Bang Khun…"
+    },
+    {
+      "kind": "smoke",
+      "title": "Wildfires soar in western Pará, air quality hits critical levels, and cases reach 1,189 · GlobeAlert",
+      "url": "https://www.globealert.ai/news/wildfires-soar-in-western-para-air-quality-hits-critical-levels-and-cases-reach-d9193112",
+      "date": "2026-12-26",
+      "quote": "Disaster● Elevated 4h ago · Dec 26, 2026, 6:05 PM # Wildfires soar in western Pará, air quality hits critical levels, and cases reach 1,189 GlobeAlert Desk · curated from G1 · Brazil · South America…"
+    },
+    {
+      "kind": "dust",
+      "title": "Pomarańczowe niebo nad Wyspami Kanaryjskimi. To kalima",
+      "url": "https://wiadomosci.wp.pl/pomaranczowe-niebo-nad-wyspami-kanaryjskimi-to-kalima-7365514666543520a",
+      "date": "2026-12-25",
+      "quote": "Pomarańczowe niebo nad Wyspami Kanaryjskimi. To kalima 25 grudnia 2026, 19:27 # Pomarańczowe niebo nad Wyspami Kanaryjskimi. To kalima Kalima na Fuerteventurze więcej, rozwiń cały opis zdjęcia…"
+    },
+    {
+      "kind": "dust",
+      "title": "Calima explained: Sahara dust over Lanzarote at Christmas",
+      "url": "https://www.nacionale.com/en/articles/what-is-calima-lanzarote-canary-islands-saharan-dust-christmas-day-forecast-flights",
+      "date": "2026-12-25",
+      "quote": "Calima is Saharan dust blown over the Canary Islands. ... Dec. 24, 2026, 7:44 p.m. ... Calima is the local name for the haze of dust that hot, dry winds carry from the Sahara over the Canary…"
+    },
+    {
+      "kind": "dust",
+      "title": "Saharan dust to cloud skies over all Canary Islands this weekend",
+      "url": "https://www.teneriffa-news.com/en/news-en/canary-islands-news/saharan-dust-to-cloud-skies-over-all-canary-islands-this-weekend_1510388.html",
+      "date": "2026-12-25",
+      "quote": "25 Dec 2026, 06:42 3 min read ... Saharan dust will cloud the skies over all seven Canary Islands on Saturday and Sunday. A yellow alert applies to every island from 00:00 to 11:59 on Saturday…"
+    },
+    {
+      "kind": "dust",
+      "title": "Llega el polvo sahariano a Canarias y se activan las alertas: rachas de más de 90 km/h",
+      "url": "https://diariodeavisos.elespanol.com/canariasenred/el-polvo-sahariano/",
+      "date": "2026-12-26",
+      "quote": "Las siete islas amanecen en aviso por calima y seis de ellas, también por viento. El Hierro está en naranja y el norte del área metropolitana de Tenerife puede superar los 90 km/h. El polvo no se va…"
+    },
+    {
+      "kind": "dust",
+      "title": "Canary Islands: Storm gusts and Calima as El Hierro placed on orange alert",
+      "url": "https://www.teneriffa-news.com/en/news-en/canary-islands-news/canary-islands-storm-gusts-and-calima-as-el-hierro-placed-on-orange-alert_1510347.html",
+      "date": "2026-12-25",
+      "quote": "The Canary Islands face a windy Friday. El Hierro is under an orange alert because of gusts of up to 90 kilometres per hour, and Calima is moving across all the islands. A yellow wind warning is…"
+    },
+    {
+      "kind": "dust",
+      "title": "Canary Islands calima 24-28 December: dust above limit",
+      "url": "https://cita.news/en/canary-islands-calima-24-28-december-dust.html",
+      "date": "2026-12-24",
+      "quote": "By Martin Kosinski 24 December 2026 The calima reaches Fuerteventura and Lanzarote from midday on Thursday 24 December and stays strong until at least Monday 28 December. The Canary Islands health…"
+    },
+    {
+      "kind": "dust",
+      "title": "Saharan Dust Over Madeira: Limit Time Outdoors Until Sunday",
+      "url": "https://www.timesofmadeira.com/saharan-dust-madeira-worst-this-year",
+      "date": "2026-12-25",
+      "quote": "A cloud of dust from North Africa is hanging over Madeira this Christmas. All three air quality stations on the island are measuring levels far above normal. Dust is expected to peak today and stay…"
+    },
+    {
+      "kind": "dust",
+      "title": "Navidad bajo el polvo sahariano, con 1.500 microgramos/m³ en Fuerteventura",
+      "url": "https://www.fuerteventuradigital.com/el-tiempo/navidad-polvo-sahariano-1500-microgramos-m-fuerteventura/20261225134147012686.html",
+      "date": "2026-12-25",
+      "quote": "25/dic/26 El episodio de calima que afecta a Fuerteventura desde la jornada de Nochebuena dejó concentraciones superiores a los 1.500 microgramos por metro cúbico de partículas PM10 en Puerto del…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Indonesia’s Mount Dukono erupts, triggers aviation warning and safety advisory | DD News",
+      "url": "https://ddnews.gov.in/en/indonesias-mount-dukono-erupts-triggers-aviation-warning-and-safety-advisory/",
+      "date": "2026-12-29",
+      "quote": "20/02/25 | 9:38 pm | Halmahera Island | Mount Dukono | North Maluku province | Volcano ## Indonesia’s Mount Dukono erupts, triggers aviation warning and safety advisory Mount Dukono, located in…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Kilauea Volcanic Ash Advisory: ash Plume to 24,000 ft (7,300 m) as of Dec 28, 23:26 UTC",
+      "url": "https://www.volcanodiscovery.com/kilauea/news/460024/vaac-advisory-2026-063.html",
+      "date": "2026-12-29",
+      "quote": "Kilauea Volcanic Ash Advisory: ash Plume to 24,000 ft (7,300 m) as of Dec 28, 23:26 UTC # Kilauea Volcanic Ash Advisory: ash plume to 24,000 ft (7,300 m) as of Dec 28, 23:26 UTC Tuesday, Dec 29…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Ash cloud from Ethiopia’s Hayli Gubbi volcano disrupts major international flights from Delhi | DD News",
+      "url": "https://ddnews.gov.in/en/ash-cloud-from-ethiopias-hayli-gubbi-volcano-disrupts-major-international-flights-from-delhi/",
+      "date": "2026-12-29",
+      "quote": "25/11/25 | 11:43 am | Ethiopia | Hayli Gubbi volcano | Indian Airlines ## Ash cloud from Ethiopia’s Hayli Gubbi volcano disrupts major international flights from Delhi Ethiopia’s Hayli Gubbi volcano…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Popocatépetl Volcanic Ash Advisory: ash Plume to 20,000 ft (6,100 m) as of Dec 29, 03:11 UTC",
+      "url": "https://www.volcanodiscovery.com/popocatepetl/news/460424/vaac-advisory-2026-493.html",
+      "date": "2026-12-29",
+      "quote": "Popocatépetl Volcanic Ash Advisory: ash Plume to 20,000 ft (6,100 m) as of Dec 29, 03:11 UTC # Popocatépetl Volcanic Ash Advisory: ash plume to 20,000 ft (6,100 m) as of Dec 29, 03:11 UTC Tuesday…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Sheveluch Volcano (Kamchatka, Russia): Intense Explosive Activity, ash Regularly to 33,000 ft (10 km) Above sea Level",
+      "url": "https://www.volcanodiscovery.com/sheveluch/news/454417/Sheveluch-volcano-Kamchatka-Russia-intense-explosive-activity-ash-regularly-to-33000-ft-10-km-above-.html",
+      "date": "2026-12-22",
+      "quote": "# Sheveluch volcano (Kamchatka, Russia): intense explosive activity, ash regularly to 33,000 ft (10 km) above sea level Tuesday, Dec 22, 2026 09:17 | 6 days ago | By: T The activity at the volcano…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Flights cancelled to and from Indonesia’s Bali due to volcanic ash | DD News",
+      "url": "https://ddnews.gov.in/en/flights-cancelled-to-and-from-indonesias-bali-due-to-volcanic-ash/",
+      "date": "2026-12-29",
+      "quote": "13/11/24 | 11:24 am | Bali | Flights Cancelled | Indonesia ## Flights cancelled to and from Indonesia’s Bali due to volcanic ash Several international airlines cancelled flights to and from…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Indonesia’s Anak Krakatau eruption halts flights, schools, fishing | DD News",
+      "url": "https://ddnews.gov.in/en/indonesias-anak-krakatau-eruption-halts-flights-schools-fishing/",
+      "date": "2026-12-29",
+      "quote": "06/09/26 | 12:59 pm | Indonesia | Jakarta | Mount Anak Krakatau | Volcanic eruption | Volcano ## Indonesia’s Anak Krakatau eruption halts flights, schools, fishing (File Pic) An eruption of…"
+    },
+    {
+      "kind": "volcano",
+      "title": "Indonesian volcano eruption forces evacuations, airport closure | DD News",
+      "url": "https://ddnews.gov.in/en/indonesian-volcano-eruption-forces-evacuations-airport-closure/",
+      "date": "2026-12-29",
+      "quote": "18/04/24 | 2:53 pm | Indonesian volcano | lava | North Sulawesi | Ruang volcano ## Indonesian volcano eruption forces evacuations, airport closure Indonesia shut a provincial airport and evacuated…"
+    }
+  ],
+  "retrieved": "December 29, 2026"
+}
